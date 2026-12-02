@@ -2,6 +2,13 @@
   "schema": 1,
   "updated": "2026-12-01",
   "studio": "Quinto Sol Studio",
+  "cameo": {
+    "enabled": true,
+    "firstAfter": 3,
+    "everyHours": 24,
+    "restAfterCloses": 3,
+    "restHours": 72
+  },
   "games": [
     {
       "id": "opusbeat",

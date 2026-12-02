@@ -8,11 +8,12 @@ quintosol-catalog/
 ├── img/
 │   ├── icons/            ← íconos 256×256 .webp  (nombre = id del juego)
 │   └── banners/          ← banners 1024×500 .webp (opcional)
+├── sdk/QuintoSolCrossPromo.js ← copia del módulo que va dentro de cada juego (los juegos NO lo cargan de aquí)
 ├── .nojekyll             ← para que GitHub Pages sirva todo tal cual
 └── README.md
 ```
 
-URL pública: `https://TU_USUARIO.github.io/quintosol-catalog/catalog.json`
+URL pública: `https://oscarzoso.github.io/quintosol-catalog/catalog.json`
 
 ## Campos de cada juego
 
@@ -31,6 +32,13 @@ URL pública: `https://TU_USUARIO.github.io/quintosol-catalog/catalog.json`
 | `priority` | Qué tanto sale en el cameo | 0 a 100. **0 = no sale**. 10 sale 10 veces más que 1 |
 | `active` | Encendido | `true` / `false` |
 | `featured` | Destacado | `true` = sale primero en "Más juegos" y pesa el doble en el cameo |
+
+## Reglas del cameo
+
+```json
+"cameo": { "enabled": true, "firstAfter": 3, "everyHours": 24, "restAfterCloses": 3, "restHours": 72 }
+```
+Primera vez en el 3er momento feliz, luego máximo 1 cada 24 h; si lo cierran 3 veces seguidas, descansa 72 h. `"enabled": false` lo apaga en todos los juegos.
 
 ## Recetas
 
