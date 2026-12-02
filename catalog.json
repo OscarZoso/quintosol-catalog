@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "updated": "2026-12-01",
+  "studio": "Quinto Sol Studio",
+  "games": [
+    {
+      "id": "opusbeat",
+      "name": "OPUS BEAT",
+      "android": "mx.opusbeat.app",
+      "ios": "",
+      "description": {
+        "es": "Toca al ritmo con dos pulgares: clásica remix, corridos, reggaetón, phonk y más.",
+        "en": "Two-thumb rhythm game: remixed classics, corridos, reggaeton, phonk and more.",
+        "pt": "Ritmo com dois polegares: clássicos remixados, corridos, reggaeton, phonk e mais."
+      },
+      "icon": "img/icons/opusbeat.webp",
+      "banner": "",
+      "color": "#ff3fd4",
+      "googlePlay": "https://play.google.com/store/apps/details?id=mx.opusbeat.app",
+      "appStore": "",
+      "priority": 5,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "jaguarjewels",
+      "name": "Jaguar Jewels",
+      "android": "mx.jaguarjewels.aztlan",
+      "ios": "",
+      "description": {
+        "es": "Combina joyas sagradas, despierta el poder del jaguar y encuentra Aztlán.",
+        "en": "Match sacred jewels, awaken the jaguar's power and find Aztlán.",
+        "pt": "Combine joias sagradas, desperte o poder do jaguar e encontre Aztlán."
+      },
+      "icon": "img/icons/jaguarjewels.webp",
+      "banner": "",
+      "color": "#f0b429",
+      "googlePlay": "https://play.google.com/store/apps/details?id=mx.jaguarjewels.aztlan",
+      "appStore": "",
+      "priority": 5,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "itza",
+      "name": "ITZA: Mayan Marble Quest",
+      "android": "mx.itza.app",
+      "ios": "",
+      "description": {
+        "es": "Dispara esferas sagradas, invoca a los dioses mayas y salva a Kukulkán.",
+        "en": "Shoot sacred marbles, summon the Mayan gods and save Kukulkán.",
+        "pt": "Dispare esferas sagradas, invoque os deuses maias e salve Kukulkán."
+      },
+      "icon": "img/icons/itza.webp",
+      "banner": "",
+      "color": "#2ad18c",
+      "googlePlay": "https://play.google.com/store/apps/details?id=mx.itza.app",
+      "appStore": "",
+      "priority": 5,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "eyezap",
+      "name": "Eyezap",
+      "android": "mx.eyezap.app",
+      "ios": "",
+      "description": {
+        "es": "Ve el ícono, tócalo primero. Reflejos en línea contra todo el mundo.",
+        "en": "See the icon, tap it first. Fast reflex battles against the whole world.",
+        "pt": "Veja o ícone, toque primeiro. Reflexos online contra o mundo todo."
+      },
+      "icon": "img/icons/eyezap.webp",
+      "banner": "",
+      "color": "#ff5a3c",
+      "googlePlay": "https://play.google.com/store/apps/details?id=mx.eyezap.app",
+      "appStore": "",
+      "priority": 5,
+      "active": true,
+      "featured": false
+    }
+  ]
+}
